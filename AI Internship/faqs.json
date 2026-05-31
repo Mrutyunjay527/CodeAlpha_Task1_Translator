@@ -1,0 +1,44 @@
+{
+    "faqs": [
+        {
+            "question": "What are the admission requirements?",
+            "answer": "To get admitted, you need to submit your 10th and 12th marksheets, entrance exam scores, and a filled application form."
+        },
+        {
+            "question": "When does the academic year start?",
+            "answer": "The academic year typically starts in July or August."
+        },
+        {
+            "question": "What courses are offered?",
+            "answer": "We offer undergraduate, postgraduate, and diploma courses in Engineering, Science, Arts, and Commerce."
+        },
+        {
+            "question": "How do I apply for a scholarship?",
+            "answer": "You can apply for scholarships through the university portal. Merit and need-based scholarships are available."
+        },
+        {
+            "question": "What is the fee structure?",
+            "answer": "Engineering courses cost around 80,000 per year, while Arts courses cost around 30,000 per year."
+        },
+        {
+            "question": "Is hostel accommodation available?",
+            "answer": "Yes, separate hostels are available for boys and girls with mess facilities included."
+        },
+        {
+            "question": "How do I get my marksheet?",
+            "answer": "Marksheets are distributed after results are declared. You can also download them from the student portal."
+        },
+        {
+            "question": "What is the attendance requirement?",
+            "answer": "A minimum of 75% attendance is required to be eligible for examinations."
+        },
+        {
+            "question": "How do I contact the principal?",
+            "answer": "You can contact the principal's office at principal@university.edu or visit Room 101 in the admin block."
+        },
+        {
+            "question": "Is there a library on campus?",
+            "answer": "Yes, our central library is open from 8 AM to 8 PM on weekdays and 9 AM to 5 PM on weekends."
+        }
+    ]
+}
